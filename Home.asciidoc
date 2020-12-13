@@ -1,0 +1,21 @@
+Welcome to the InternetU wiki!
+
+Project file structure.
+
+The project is organized by folders.
+
+pre doc/ the documentation of the present project.
+pre courses/ the contents of the courses.
+
+Each folder represents hierarchically: a field, subject, organization ,course, etc. (date, id ,..).
+Each course must provide documents:
+
+*. "presentation" (txt or pdf) with the presentation of the team, websites, e-mails, or contact information.
+*. "syllabus" (txt or pdf) with the included subjects of study and bibliography.
+*. "activities" (txt or pdf) with the activities of the course.
+
+And folder(s):
+*. contents/ containing all the files of the course.
+*. eval/ containing all the evaluations of the course.
+
+Preferably include only references of external work.
