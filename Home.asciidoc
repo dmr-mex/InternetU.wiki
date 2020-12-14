@@ -11,16 +11,16 @@ courses/ the contents of the courses.
 Each folder represents hierarchically: a field, subject, organization ,course, etc. (date, id , difficulty ,..).
 Each course must provide:
 
-*. "presentation" (txt or pdf) with the presentation of the team, websites, e-mails, payment, contact information and sessions for questions & answers.
+"presentation" (txt or pdf) with the presentation of the team, websites, e-mails, payment, contact information and sessions for questions & answers.
 
-*. "syllabus" (txt or pdf) with the detailed list of included subjects and bibliography.
+"syllabus" (txt or pdf) with the detailed list of included subjects and bibliography.
 
-*. "activities" (txt or pdf) with the activities of the course.
+"activities" (txt or pdf) with the activities of the course.
 
 And folder(s):
 
-*. contents/ containing all the files of the course.
+contents/ containing all the files of the course.
 
-*. data/ data for machines
+data/ data for machines
 
 Preferably include only references of external work (books, videos, big files) in urls.
